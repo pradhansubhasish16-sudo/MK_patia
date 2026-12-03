@@ -1,0 +1,99 @@
+{
+  "source_file": "_raw_assets/sidhant/new_sid_hondu.glb",
+  "output_file": "D:\\IT\\Website\\MK_Patia\\public\\assets\\fighters\\sidhant\\model.glb",
+  "triangle_count": 3698,
+  "file_size_kb": 3638.21,
+  "bounding_box": {
+    "blender_z_up": {
+      "min": [
+        -0.67733,
+        -0.23115,
+        -0.0
+      ],
+      "max": [
+        0.67733,
+        0.23115,
+        1.8
+      ],
+      "dimensions": [
+        1.35465,
+        0.46231,
+        1.8
+      ]
+    },
+    "gltf_y_up_dimensions_m": {
+      "width_x": 1.35465,
+      "height_y": 1.8,
+      "depth_z": 0.46231
+    }
+  },
+  "bone_count": 66,
+  "root_bone_name": "mixamorig:Hips",
+  "animation_mode_used": "ACTIONS",
+  "animation_clip_count": 7,
+  "animation_clips": [
+    "High_Kick",
+    "Idle_10",
+    "Jumping_Punch",
+    "Left_Short_Hook_from_Guard",
+    "Right_Uppercut_from_Guard",
+    "Running",
+    "Walking"
+  ],
+  "normalization": {
+    "yaw_applied_deg": 0.0,
+    "scale_factor_applied": 1.011236
+  },
+  "exported_meshes": [
+    "Mesh_0"
+  ],
+  "textures": [
+    {
+      "name": "Image_0",
+      "original_size": [
+        1024,
+        1024
+      ],
+      "final_size": [
+        1024,
+        1024
+      ],
+      "resized": false,
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "Image_1",
+      "original_size": [
+        1024,
+        1024
+      ],
+      "final_size": [
+        1024,
+        1024
+      ],
+      "resized": false,
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "Image_2",
+      "original_size": [
+        1024,
+        1024
+      ],
+      "final_size": [
+        1024,
+        1024
+      ],
+      "resized": false,
+      "colorspace": "Non-Color"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Material_0",
+      "principled_bsdf": true
+    }
+  ],
+  "nodes": 68,
+  "meshes": 1
+}

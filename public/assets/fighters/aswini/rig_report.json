@@ -1,0 +1,98 @@
+{
+  "source_file": "D:\\IT\\Website\\MK_Patia\\_raw_assets\\aswini\\aswini.glb",
+  "output_file": "D:\\IT\\Website\\MK_Patia\\public\\assets\\fighters\\aswini\\model.glb",
+  "triangle_count": 2810,
+  "file_size_kb": 3783.68,
+  "bounding_box": {
+    "blender_z_up": {
+      "min": [
+        -0.63057,
+        -0.18826,
+        -0.0
+      ],
+      "max": [
+        0.63057,
+        0.18826,
+        1.8
+      ],
+      "dimensions": [
+        1.26113,
+        0.37653,
+        1.8
+      ]
+    },
+    "gltf_y_up_dimensions_m": {
+      "width_x": 1.26113,
+      "height_y": 1.8,
+      "depth_z": 0.37653
+    }
+  },
+  "bone_count": 66,
+  "root_bone_name": "mixamorig:Hips",
+  "animation_mode_used": "ACTIONS",
+  "animation_clip_count": 8,
+  "animation_clips": [
+    "funny_jab1",
+    "FunnyDancing_02",
+    "Kick_a_Soccer_Ball",
+    "Punch_Combo_4",
+    "Punch_Forward_with_Both_Fists",
+    "Running",
+    "Shouting_Angrily",
+    "Walking"
+  ],
+  "normalization": {
+    "yaw_applied_deg": 0.0,
+    "scale_factor_applied": 1.077844
+  },
+  "exported_meshes": [
+    "Mesh_0"
+  ],
+  "textures": [
+    {
+      "name": "Image_0",
+      "original_size": [
+        2048,
+        2048
+      ],
+      "final_size": [
+        1024,
+        1024
+      ],
+      "resized": true,
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "Image_1",
+      "original_size": [
+        2048,
+        2048
+      ],
+      "final_size": [
+        1024,
+        1024
+      ],
+      "resized": true,
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "Image_2",
+      "original_size": [
+        2048,
+        2048
+      ],
+      "final_size": [
+        1024,
+        1024
+      ],
+      "resized": true,
+      "colorspace": "Non-Color"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Material_0",
+      "principled_bsdf": true
+    }
+  ]
+}

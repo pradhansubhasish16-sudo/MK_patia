@@ -1,0 +1,99 @@
+{
+  "source_file": "D:\\IT\\Website\\MK_Patia\\_raw_assets\\pullock\\pullock.glb",
+  "output_file": "D:\\IT\\Website\\MK_Patia\\public\\assets\\fighters\\pullock\\model.glb",
+  "triangle_count": 3920,
+  "file_size_kb": 4409.41,
+  "bounding_box": {
+    "blender_z_up": {
+      "min": [
+        -0.59862,
+        -0.20037,
+        -0.0
+      ],
+      "max": [
+        0.59862,
+        0.20037,
+        1.8
+      ],
+      "dimensions": [
+        1.19724,
+        0.40073,
+        1.8
+      ]
+    },
+    "gltf_y_up_dimensions_m": {
+      "width_x": 1.19724,
+      "height_y": 1.8,
+      "depth_z": 0.40073
+    }
+  },
+  "bone_count": 66,
+  "root_bone_name": "mixamorig:Hips",
+  "animation_mode_used": "ACTIONS",
+  "animation_clip_count": 9,
+  "animation_clips": [
+    "_360_Power_Spin_Jump",
+    "Boxing_Guard_Right_Straight_Kick",
+    "Dont_You_Dare",
+    "Elbow_Strike",
+    "Idle_03",
+    "Kung_Fu_Punch",
+    "Proud_Strut",
+    "Running",
+    "Walking"
+  ],
+  "normalization": {
+    "yaw_applied_deg": 0.0,
+    "scale_factor_applied": 0.947369
+  },
+  "exported_meshes": [
+    "Mesh_0"
+  ],
+  "textures": [
+    {
+      "name": "Image_0",
+      "original_size": [
+        2048,
+        2048
+      ],
+      "final_size": [
+        1024,
+        1024
+      ],
+      "resized": true,
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "Image_1",
+      "original_size": [
+        2048,
+        2048
+      ],
+      "final_size": [
+        1024,
+        1024
+      ],
+      "resized": true,
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "Image_2",
+      "original_size": [
+        2048,
+        2048
+      ],
+      "final_size": [
+        1024,
+        1024
+      ],
+      "resized": true,
+      "colorspace": "Non-Color"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Material_0",
+      "principled_bsdf": true
+    }
+  ]
+}

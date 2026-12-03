@@ -1,0 +1,101 @@
+{
+  "source_file": "D:\\IT\\Website\\MK_Patia\\_raw_assets\\arijit\\pig_Arijit.glb",
+  "output_file": "D:\\IT\\Website\\MK_Patia\\public\\assets\\fighters\\arijit\\model.glb",
+  "triangle_count": 3028,
+  "file_size_kb": 3889.81,
+  "bounding_box": {
+    "blender_z_up": {
+      "min": [
+        -0.79374,
+        -0.21529,
+        0.0
+      ],
+      "max": [
+        0.79374,
+        0.21529,
+        1.8
+      ],
+      "dimensions": [
+        1.58748,
+        0.43058,
+        1.8
+      ]
+    },
+    "gltf_y_up_dimensions_m": {
+      "width_x": 1.58748,
+      "height_y": 1.8,
+      "depth_z": 0.43058
+    }
+  },
+  "bone_count": 66,
+  "root_bone_name": "mixamorig:Hips",
+  "animation_mode_used": "ACTIONS",
+  "animation_clip_count": 11,
+  "animation_clips": [
+    "Axe_Breathe_and_Look_Around",
+    "Block1",
+    "Double_kick_forward",
+    "Idle_10",
+    "Left_Hook_from_Guard",
+    "Punch_Combo_1",
+    "Right_Jab_from_Guard",
+    "Running",
+    "victory_pig2",
+    "Walk_Backward",
+    "Walking"
+  ],
+  "normalization": {
+    "yaw_applied_deg": 0.0,
+    "scale_factor_applied": 1.058824
+  },
+  "exported_meshes": [
+    "Mesh_0"
+  ],
+  "textures": [
+    {
+      "name": "Image_0",
+      "original_size": [
+        2048,
+        2048
+      ],
+      "final_size": [
+        1024,
+        1024
+      ],
+      "resized": true,
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "Image_1",
+      "original_size": [
+        2048,
+        2048
+      ],
+      "final_size": [
+        1024,
+        1024
+      ],
+      "resized": true,
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "Image_2",
+      "original_size": [
+        2048,
+        2048
+      ],
+      "final_size": [
+        1024,
+        1024
+      ],
+      "resized": true,
+      "colorspace": "Non-Color"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Material_0",
+      "principled_bsdf": true
+    }
+  ]
+}
