@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MK Patia</string>
+    <string name="title_activity_main">MK Patia</string>
+    <string name="package_name">com.patia.mkpatia</string>
+    <string name="custom_url_scheme">com.patia.mkpatia</string>
+</resources>
