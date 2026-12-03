@@ -19,6 +19,8 @@ _archive/
 _debug_screenshots/
 .playwright-mcp/
 .venv/
+AGENTS.md
+SESSION_NOTES.md
 
 # Editor directories and files
 .vscode/*
